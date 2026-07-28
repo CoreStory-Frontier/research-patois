@@ -1,0 +1,6 @@
+/target
+**/*.rs.bk
+
+# Captured runs are the experimental record and ARE committed (DESIGN.md §6).
+# Scratch output from ad-hoc runs is not.
+/scratch/

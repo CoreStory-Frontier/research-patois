@@ -1,0 +1,10 @@
+[toolchain]
+# Pinned so results are reproducible across machines and CI — bump deliberately, never float.
+#
+# Not optional: the rustup default on the development machine was 1.85, which predates let-chain
+# stabilisation (1.88, edition 2024). Without this pin, rig-core 0.39 fails to compile with ~114
+# E0658 errors, and so does this crate's own source. A pin in a *sibling* repository does not apply
+# here, which is exactly how the problem went unnoticed.
+channel = "1.97.1-2026-07-16"
+components = ["rustfmt", "clippy", "rust-analyzer", "rust-src"]
+profile = "minimal"

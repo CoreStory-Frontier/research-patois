@@ -1,0 +1,22 @@
+PATOIS — Prompts As The Orchestration Intelligence Strategy
+
+Copyright 2026 CoreStory.ai
+
+Research and authorship: Bob McWhirter.
+
+This repository is dual-licensed by content type:
+
+  * Source code (everything under src/, Cargo.toml, rust-toolchain.toml)
+      Apache License, Version 2.0 — see LICENSE.
+
+  * Prose and data (PAPER.md, README.md, DESIGN.md, RESULTS.md, RESEARCH_DIARY.md,
+    PATOIS-BRIEF.md, PAPER-PREDRAFT.md, and everything under traces/)
+      Creative Commons Attribution 4.0 International — see LICENSE-CC-BY-4.0.
+
+The split is deliberate. Apache-2.0 carries an explicit patent grant, which suits
+code intended to be reused and makes it plain that no patent claim is being
+pursued over the mechanism studied here. CC BY 4.0 is the academic norm for a
+write-up and its underlying data: attribution is required, and reuse is otherwise
+unrestricted. Share-alike was considered and rejected, because propagating a
+copyleft obligation to derivative work discourages exactly the citation and reuse
+a negative result most needs.
